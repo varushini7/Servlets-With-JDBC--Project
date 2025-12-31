@@ -1,0 +1,23 @@
+<h2>Add Book</h2>
+<form action="LibraryServlet" method="post">
+    <!-- Hidden input to tell servlet this is an add request -->
+    <input type="hidden" name="action" value="add">
+
+    Title: <input type="text" name="title"><br><br>
+    Author: <input type="text" name="author"><br><br>
+    Price: <input type="text" name="price"><br><br>
+
+    <input type="submit" value="Add Book">
+</form>
+
+<hr>
+
+<h2>View Books</h2>
+<form action="LibraryServlet" method="get">
+    <!-- Hidden input to tell servlet this is a view request -->
+    <input type="hidden" name="action" value="view">
+    <input type="submit" value="View Books">
+</form>
+
+</body>
+</html>
